@@ -1,0 +1,10 @@
+{
+  "name": "ponto-senai",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "exceljs": "^4.3.0"
+  }
+}
